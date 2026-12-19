@@ -302,3 +302,6 @@ rep('<option value="all">All seasons (2014 to 2023)</option>`;', '<option value=
 rep('seasonSel.value=store.get("mk_season","2022");', 'seasonSel.value=store.get("mk_season",seasons[seasons.length-1]);')
 open(SP + "/ob/index.html", "w", encoding="utf-8", newline="").write(s)
 print("season fixes ok")
+s = open(SP + "/ob/index.html", encoding="utf-8").read()
+s = s.replace("A fan-run quiz club for the Tom Banton faithful. Every answer comes straight off a real scorecard, so if you get one wrong, it's plumb.</p>", "A fan-run quiz club for the Tom Banton faithful.</p>")
+open(SP + "/ob/index.html", "w", encoding="utf-8", newline="").write(s)
